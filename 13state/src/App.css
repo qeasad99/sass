@@ -1,0 +1,16 @@
+button {
+    width: 200px;
+    margin: 20px auto;
+    background-color: yellowgreen;
+}
+
+/* 좋아요를 눌렀을 때 */
+button.active {
+    background-color: #ff5b75;
+    color: white;
+}
+
+button.push {
+    background-color: blueviolet;
+    color: #fff;
+}

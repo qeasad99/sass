@@ -1,0 +1,11 @@
+function Footer() {
+    return (
+
+        <footer>
+            <p>커피 하우스</p>
+            <p>전화번호 : 02-123-1234</p>
+            <p>위치 : 화곡역</p>
+        </footer>
+    )
+}
+export default Footer;

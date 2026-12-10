@@ -1,0 +1,36 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: lightblue;
+    --color: purple;
+    --font-size: 50px;
+
+}
+
+section {
+    background-color: var(--bg);
+    text-align: center;
+    cursor: pointer;
+
+    ul {
+
+        font-size: var(--font-size);
+
+        &:hover {
+            background-color: #eee;
+        }
+    }
+
+    p {
+        color: var(--color);
+        font-size: var(--font-size);
+
+        &:hover {
+            background-color: #eee;
+        }
+    }
+}
